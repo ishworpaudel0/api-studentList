@@ -1,0 +1,56 @@
+.userlist-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.users {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #eee;
+}
+
+.users:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* User ID badge */
+.users p:first-child {
+  display: inline-block;
+  background: #3498db;
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+/* Title styling */
+.users p:nth-child(2) {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #2c3e50;
+  margin: 0.5rem 0;
+  text-transform: capitalize;
+}
+
+/* Body text styling */
+.users p:last-child {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Loading state styling */
+.loading-text {
+  text-align: center;
+  font-size: 1.5rem;
+  grid-column: 1 / -1;
+  color: #3498db;
+}
